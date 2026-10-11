@@ -101,3 +101,17 @@ print(a3.dtype)
 print(a4.dtype)
 print(a5.dtype)
 print(a6.dtype)
+
+
+#Changing Datatype
+
+#astype
+print(a1.itemsize, " = a1_old_itemsize")
+a1 = a1.astype(np.int16)
+print(a1.itemsize, " = a1_new_itemsize")
+print(a2.itemsize, " = a2_old_itemsize")
+a2 = a2.astype(np.int32)
+print(a2.itemsize, " = a2_new_itemsize")
+print(a3.itemsize, " = a3_old_itemsize")
+a3 = a3.astype(np.float64)
+print(a3.itemsize, " = a3_new_itemsize")

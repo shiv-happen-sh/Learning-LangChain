@@ -237,10 +237,28 @@ for i in np.nditer(a3):
 
 
 #Reshaping
+    #Transpose
 print(a2)
 print(a2.transpose()) # or print(a2.T)
-
+    #Ravel
 print(a2.ravel())
 print(a3.ravel())
+
+#Stacking
+a1 = np.arange(12).reshape(3, 4)
+a2 = np.arange(12, 24).reshape(3, 4)
+    #Horizontal Stacking
+a3 = np.hstack((a1, a2))
+print(a3)
+a3 = np.hstack((a1, a2, a1))
+print(a3)
+    #Vertical Stacking
+a3 = np.vstack((a1, a2))
+print(a3)
+a3 = np.vstack((a1, a2, a1))
+print(a3)
+
+
+
 
 

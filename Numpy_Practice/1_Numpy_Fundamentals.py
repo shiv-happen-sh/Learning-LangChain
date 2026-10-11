@@ -188,3 +188,12 @@ print(np.std(a1, axis=0))
 print(np.std(a1, axis=1))
 print(np.var(a1, axis=1))
 print(np.var(a1, axis=0))
+
+#Dot Product
+a1 = np.arange(12).reshape(3, 4)
+a2 = np.arange(12, 24).reshape(4, 3)
+print(a1)
+print(a2)
+
+a3 = np.dot(a1, a2)
+print(a3)

@@ -147,4 +147,26 @@ print(a1 / a2)
 print(a1 % a2)
 print(a1 ** a2)
 
+#Array Functions
+a1 = np.random.random((3, 3))
+print(a1)
 
+#Round
+a1 = np.round(a1 * 100)
+print(a1)
+
+#Max, Min, Sum, Product (Whole Tensor)
+print(np.max(a1))
+print(np.min(a1))
+print(np.sum(a1))
+print(np.prod(a1))
+
+#Max, Min, Sum, Product (Individual Row/Col) [col -> 0, row -> 1]
+print(np.max(a1, axis=0)) 
+print(np.max(a1, axis=1))
+print(np.min(a1, axis=0))
+print(np.min(a1, axis=1))
+print(np.sum(a1, axis=0))
+print(np.sum(a1, axis=1))
+print(np.prod(a1, axis=0))
+print(np.prod(a1, axis=1))

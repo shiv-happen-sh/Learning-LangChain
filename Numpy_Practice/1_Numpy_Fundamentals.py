@@ -205,3 +205,10 @@ print(np.log(a1))
 print(np.round(np.random.random((2, 3)) * 100))
 print(np.floor(np.random.random((2, 3)) * 100))
 print(np.ceil(np.random.random((2, 3)) * 100))
+
+#Indexing and Slicing
+    #Indexing
+print(a1[0, 1])
+print(a2[0, 0])
+print(a3[2, 2])
+    

@@ -222,4 +222,18 @@ print(a2[::2, ::3]) #Corners of a 2-D Matrix
 print(a3[1:2, :, :])
 print(a3[:, ::2, ::2]) #Corners of a 3-D Matrix
 
+#Iterating
+for i in a1:
+    print(i) #Prints a single item
+for i in a2: 
+    print(i) #Prints a single 1-D Array
+for i in np.nditer(a2):
+    print(i)
+for i in a3:
+    print(i) #Prints a single 2-D Array
+for i in np.nditer(a3):
+    print(i)
+    
+
+
 

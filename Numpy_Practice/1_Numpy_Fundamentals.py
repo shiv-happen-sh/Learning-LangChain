@@ -266,9 +266,3 @@ print(np.hsplit(a4, 4))
     #Vertical Splitting
 print(np.vsplit(a4, 3))
 print(np.vsplit(a4, 9))
-
-
-
-
-
-

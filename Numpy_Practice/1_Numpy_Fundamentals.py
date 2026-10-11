@@ -248,15 +248,25 @@ print(a3.ravel())
 a1 = np.arange(12).reshape(3, 4)
 a2 = np.arange(12, 24).reshape(3, 4)
     #Horizontal Stacking
-a3 = np.hstack((a1, a2))
-print(a3)
-a3 = np.hstack((a1, a2, a1))
-print(a3)
+a4 = np.hstack((a1, a2))
+print(a4)
+a4 = np.hstack((a1, a2, a1))
+print(a4)
     #Vertical Stacking
-a3 = np.vstack((a1, a2))
-print(a3)
-a3 = np.vstack((a1, a2, a1))
-print(a3)
+a4 = np.vstack((a1, a2))
+print(a4)
+a4 = np.vstack((a1, a2, a1))
+print(a4)
+
+#Splitting
+print(a4)
+    #Horizontal Splitting
+print(np.hsplit(a4, 2))
+print(np.hsplit(a4, 4))
+    #Vertical Splitting
+print(np.vsplit(a4, 3))
+print(np.vsplit(a4, 9))
+
 
 
 

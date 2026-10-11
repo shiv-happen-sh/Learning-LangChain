@@ -202,3 +202,6 @@ print(a3)
 print(np.log(a1))
 
 #Round, Floor, Ceil
+print(np.round(np.random.random((2, 3)) * 100))
+print(np.floor(np.random.random((2, 3)) * 100))
+print(np.ceil(np.random.random((2, 3)) * 100))

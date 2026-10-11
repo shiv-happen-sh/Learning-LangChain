@@ -59,3 +59,45 @@ print(arr_linspace)
 #np.identity
 arr_identity = np.identity(3)
 print(arr_identity)
+
+
+#Array Attributes
+
+#dim & shape
+a1 = np.arange(1, 13).reshape(12)#dimensions = 1, shape = (12)
+print(a1)
+a1_dim = np.ndim(a1)
+print(a1_dim)
+a1_shape = np.shape(a1)
+print(a1_shape)
+a2 = np.arange(1, 13).reshape(2, 6)#dimensions = 2, shape = (2, 6)
+print(a2)
+a2_dim = np.ndim(a2)
+print(a2_dim)
+a2_shape = np.shape(a2)
+print(a2_shape)
+a3 = np.arange(1, 13).reshape(2, 2, 3)#dimensions = 3, shape = (2, 2, 3)
+print(a3)
+a3_dim = np.ndim(a3)
+print(a3_dim)
+a3_shape = np.shape(a3)
+print(a3_shape)
+
+#itemsize
+a4 = np.array([1, 2, 3], dtype=bool)
+a4_size = a4.itemsize
+print(a4_size)
+a5 = np.array([1, 2, 3], dtype=int)
+a5_size = a5.itemsize
+print(a5_size)
+a6 = np.array([1, 2, 3],dtype=complex)
+a6_size = a6.itemsize
+print(a6_size)
+
+#dtype
+print(a1.dtype)
+print(a2.dtype)
+print(a3.dtype)
+print(a4.dtype)
+print(a5.dtype)
+print(a6.dtype)

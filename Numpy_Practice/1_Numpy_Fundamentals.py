@@ -161,7 +161,8 @@ print(np.min(a1))
 print(np.sum(a1))
 print(np.prod(a1))
 
-#Max, Min, Sum, Product (Individual Row/Col) [col -> 0, row -> 1]
+#Max, Min, Sum, Product (Individual Row/Col) 
+#[Col -> 0, Row -> 1]
 print(np.max(a1, axis=0)) 
 print(np.max(a1, axis=1))
 print(np.min(a1, axis=0))
@@ -170,3 +171,20 @@ print(np.sum(a1, axis=0))
 print(np.sum(a1, axis=1))
 print(np.prod(a1, axis=0))
 print(np.prod(a1, axis=1))
+
+#Mean, Median, Standard Deviation, Variance (Whole Tensor)
+print(np.mean(a1))
+print(np.median(a1))
+print(np.std(a1))
+print(np.var(a1))
+
+#Mean, Median, Standard Deviation, Variance (Individual Row/Col)
+#[Col -> 0, Row -> 1]
+print(np.mean(a1, axis=0))
+print(np.mean(a1, axis=1))
+print(np.median(a1, axis=0))
+print(np.median(a1, axis=1))
+print(np.std(a1, axis=0))
+print(np.std(a1, axis=1))
+print(np.var(a1, axis=1))
+print(np.var(a1, axis=0))

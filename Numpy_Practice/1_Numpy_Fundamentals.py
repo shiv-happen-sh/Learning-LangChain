@@ -207,8 +207,19 @@ print(np.floor(np.random.random((2, 3)) * 100))
 print(np.ceil(np.random.random((2, 3)) * 100))
 
 #Indexing and Slicing
+a1 = np.arange(1, 13)
+a2 = np.arange(1, 13).reshape(3, 4)
+a3 = np.arange(27).reshape(3, 3, 3)
     #Indexing
-print(a1[0, 1])
+print(a1[0])
 print(a2[0, 0])
-print(a3[2, 2])
-    
+print(a3[0, 1, 1])
+    #Slicing
+print(a1[2:5])
+print(a2[0:2, 1:3])
+print(a3[0, :, 1:])
+print(a2[::2, ::3]) #Corners of a 2-D Matrix
+print(a3[1:2, :, :])
+print(a3[:, ::2, ::2]) #Corners of a 3-D Matrix
+
+

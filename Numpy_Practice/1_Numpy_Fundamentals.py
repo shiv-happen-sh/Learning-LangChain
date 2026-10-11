@@ -197,3 +197,8 @@ print(a2)
 
 a3 = np.dot(a1, a2)
 print(a3)
+
+#Log and Exponents
+print(np.log(a1))
+
+#Round, Floor, Ceil

@@ -115,3 +115,36 @@ print(a2.itemsize, " = a2_new_itemsize")
 print(a3.itemsize, " = a3_old_itemsize")
 a3 = a3.astype(np.float64)
 print(a3.itemsize, " = a3_new_itemsize")
+
+
+#Array Operations
+
+a1 = np.arange(12).reshape(3, 4)
+a2 = np.arange(12, 24).reshape(3, 4)
+print(a1)
+print(a2)
+
+#Scalar Operations:
+    #Arithmetic Operations
+print(a1 + 2)
+print(a1 - 2)
+print(a1 * 2)
+print(a1 / 2)
+print(a1 % 2)
+print(a1 ** 2)
+
+    #Relational Operations
+print(a2 == 15)
+print(a2 > 15)
+print(a2 < 15)
+
+#Vector Operations:
+    #Arithmetic Operations
+print(a1 + a2)
+print(a1 - a2)
+print(a1 * a2)
+print(a1 / a2)
+print(a1 % a2)
+print(a1 ** a2)
+
+

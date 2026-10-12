@@ -87,3 +87,9 @@ target = np.random.randint(1, 500, 50)
 predicted = np.random.randint(1, 500, 50)
 
 print(mse(predicted, target))
+
+#Working with missing values
+a = np.array([1, 2, 3, np.nan, np.nan, 6])
+print(a)
+print(np.isnan(a))
+print(a[~np.isnan(a)])

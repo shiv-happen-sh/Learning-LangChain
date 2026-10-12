@@ -1,6 +1,7 @@
 import numpy as np
 import time
 import sys
+import matplotlib.pyplot as plt
 
 #Numpy Array v/s Python List
     #speed
@@ -93,3 +94,17 @@ a = np.array([1, 2, 3, np.nan, np.nan, 6])
 print(a)
 print(np.isnan(a))
 print(a[~np.isnan(a)])
+
+#Plotting Graphs
+    #2-D Graph
+x = np.linspace(-10, 10, 100)
+print(x)
+y = x
+plt.plot(x, y)
+plt.show()
+x = np.linspace(-10, 10, 100)
+print(x)
+y = x ** 2
+plt.plot(x, y)
+plt.show()
+

@@ -19,4 +19,15 @@ b = np.arange(10000000, 20000000)
 start = time.time()
 c = a + b
 print("Time taken by numpy arrays: ", time.time() - start)
+    #memory
+a = [i for i in range(10000000)]
+b = [i for i in range(10000000, 20000000)]
+print(sys.getsizeof(a))
+print(sys.getsizeof(b))
+
+a = np.arange(10000000)
+b = np.arange(10000000, 20000000, dtype=np.int32)
+print(sys.getsizeof(a))
+print(sys.getsizeof(b))
     
+

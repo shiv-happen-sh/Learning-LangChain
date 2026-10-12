@@ -41,3 +41,15 @@ a = np.arange(24).reshape(6, 4)
     #Fancy Indexing
 print(a[[0, 2, 3]]) #1st, 3rd and 4th row
 print(a[:,[0, 2, 3]]) #1st, 3rd and 4th col
+
+    #Boolean Indexing
+a = np.random.randint(1, 100, 24).reshape(6, 4)
+print(a > 50)
+print(a[a > 50]) #Masks the matrix 'a > 50' on 'a' returning only the true indexes.
+
+print(a % 2 == 0)
+print(a[a % 2 == 0]) #Masks the matrix 'a % 2 == 0' on 'a' returning only the true indexes.
+
+print(a[(a > 50) & (a % 2 == 0)]) #The God :)
+
+

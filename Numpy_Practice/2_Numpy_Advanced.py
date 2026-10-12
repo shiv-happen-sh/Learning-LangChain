@@ -71,3 +71,12 @@ print(a + b)
         #If the sizes of each dimension of the two arrays do not match, dimensions with size 1 are stretched to the size of the other array.   
         #If there is a dimension whose size is not 1 in either of the two arrays, it cannot be broadcasted, and an error is raised.
 
+#Working with Mathemtical Formulas
+    #Sigmoid
+def sigmoid(array):
+    return 1 / (1 + np.exp(array))
+
+a = np.arange(10)
+print(sigmoid(a))
+
+

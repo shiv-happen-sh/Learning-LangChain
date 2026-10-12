@@ -79,4 +79,11 @@ def sigmoid(array):
 a = np.arange(10)
 print(sigmoid(a))
 
+    #Mean Squared Error
+def mse(predicted, target):
+    return np.mean((predicted - target) ** 2)
 
+target = np.random.randint(1, 500, 50)
+predicted = np.random.randint(1, 500, 50)
+
+print(mse(predicted, target))

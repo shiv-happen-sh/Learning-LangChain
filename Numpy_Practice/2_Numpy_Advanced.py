@@ -29,5 +29,7 @@ a = np.arange(10000000)
 b = np.arange(10000000, 20000000, dtype=np.int32)
 print(sys.getsizeof(a))
 print(sys.getsizeof(b))
-    
+    #convenience
+#Lists require writing loops to operate, perform operations
+#Numpy gives a way simpler syntax
 

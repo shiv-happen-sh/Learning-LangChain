@@ -105,4 +105,23 @@ print(runs[5:16]) #remember that the runs series is sorted bcz of the permanent 
 print(runs.sort_index()[5:16]) #original series sorted by index
 
 #negative slicing
+print(runs.sort_index()[-5:])
 
+#fancy indexing
+print(runs[[1, 3, 4, 5]])
+#fancy indexing using labels
+print(movies['Zokkomon'])
+
+#Editing Series
+    #using indexing
+marks_series['english'] = 100 #This edits the marks of english
+print(marks_series)
+    #if no index exists then
+marks_series[1] = 100 #This adds a new index namely 1
+print(marks_series)
+    #uisng slicing
+runs[2:4] = [100, 100]
+print(runs)
+    #using fancy indexing
+runs[[1, 2, 4]] = [100, 90, 9]
+print(runs[[1, 2, 4]])

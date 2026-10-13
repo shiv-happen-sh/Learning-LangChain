@@ -125,3 +125,42 @@ print(runs)
     #using fancy indexing
 runs[[1, 2, 4]] = [100, 90, 9]
 print(runs[[1, 2, 4]])
+
+#Series with python Functionalities
+    #len/type/dir/sorted/max/min
+print(len(subs_gained))
+print(dir(subs_gained))
+print(max(subs_gained))
+print(min(subs_gained))
+print(sorted(subs_gained))
+
+#type conversion
+print(list(marks_series))
+print(dict(marks_series))
+
+#membership operator
+print('Zokkomon' in movies) #checks whether the index is in the series or not
+print('Alia Bhatt' in movies.values) #checks whether the value is in the series or not
+
+#looping
+for i in movies:
+    print(i) #Print the values
+for i in movies.index:
+    print(i) #Print the indexes
+
+#Arithmetic Operators(Broadcasting) 1 Scalar gets broadcasted across the 1-D Array
+print(100 - marks_series)
+
+#Relational Operators
+print(runs >= 50) #Returns a boolean series
+
+#Boolean Indexing on Slices
+    #Find the matches where kohli scored a 50 or a 100
+print(runs[runs >= 50])
+    #Find number of ducks
+print(runs[runs == 0].size)
+    #Find actors who have done more than 20 movies
+m_temp = movies.value_counts()
+print(m_temp)
+#print(movies[movies.value_counts() > 20]) This will throw error because, the the indexes in the square brackets should be the movie names but it is actor names and thus pandas can't map it
+print(m_temp[m_temp > 20])

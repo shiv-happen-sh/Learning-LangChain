@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import matplotlib.pyplot as plt
 #Pandas is a fast, powerful, flexible and   easy to use open source data analysis and manipulation tool, built on top of Python
 
 #Pandas Series - Basically a column in a table, it's a 1D array holding data of any type
@@ -164,3 +165,12 @@ m_temp = movies.value_counts()
 print(m_temp)
 #print(movies[movies.value_counts() > 20]) This will throw error because, the the indexes in the square brackets should be the movie names but it is actor names and thus pandas can't map it
 print(m_temp[m_temp > 20])
+
+#plotting graphs on series
+subs_gained.plot()
+plt.show()
+subs_gained.plot(kind='bar')
+plt.show()
+m_temp = movies.value_counts()
+m_temp[m_temp > 20].plot(kind='pie')
+plt.show()

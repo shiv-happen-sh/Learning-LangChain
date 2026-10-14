@@ -117,3 +117,25 @@ print(ipl[ipl['TossWinner'] == ipl['WinningTeam']][['TossWinner', 'WinningTeam']
 print(movies[(movies['genres'].str.split('|').apply(lambda x: 'Action' in x)) & (movies['imdb_rating'] > 7.5)])
 #apply is a pandas method that runs a custom function on every single element in a series, here the series is x as genres column is now a list of words
 
+#Adding new Columns
+movies['Country'] = 'India'
+print(movies)
+
+#Adding new columns from exisitng columns
+
+movies['Lead'] = movies['actors'].str.split('|').str[0]
+#movies['Lead'] = movies['actors].str.split('|').apply(lambda x: x[0]) does not work, because some o the actors values are null which pandas treats as floats, thus python tries to access float_value[0], which throws an error, using str removes that issue
+#dropna method can also be used 
+#dropna removes all the rows with any column having missing values if desired column is not mentioned using the keyword subset
+#movies['Lead'] = movies.dropna(subset=['actors'])['actors'].str.split('|').apply(lambda x: x[0])
+#using subset = 'actors' only removes the rows where the 'actors' column has a missing value
+print(movies)
+
+#Important DataFrame Functions
+    #astype
+print(ipl.info())
+ipl['ID'] = ipl['ID'].astype('int32')
+print(ipl.info())
+
+ipl['Season'] = ipl['Season'].astype('category')
+print(ipl.info())

@@ -104,3 +104,16 @@ print(movies.loc[0:3, 'title_x':'poster_path'])
 #             LOC  -> Specify Specified Index i.e. whatever you set the index to
 
 #Filtering a DataFrame (ONE OF THE MOST IMP THINGS)
+    #Find all the ipl winners
+print((ipl[ipl['MatchNumber'] == 'Final'])[['WinningTeam', 'Season']])
+#Basically if ipl matchnumber is final, then mask it to ipl dataframe to get final matches and then extract the winningteam and season column out of them
+    #How many super over finished have occurred
+print(ipl[ipl['SuperOver'] == 'Y'].count()['ID'])
+    #How many matches has csk won in kolkata
+print(ipl[(ipl['WinningTeam'] == 'Chennai Super Kings') & (ipl['City'] == 'Kolkata')][['WinningTeam', 'City', 'MatchNumber', 'Date']])
+    #Toss winner is match winner in percentage
+print(ipl[ipl['TossWinner'] == ipl['WinningTeam']][['TossWinner', 'WinningTeam']].shape[0] * 100 / ipl.shape[0])
+    #Action movies with rating higher than 7.5
+print(movies[(movies['genres'].str.split('|').apply(lambda x: 'Action' in x)) & (movies['imdb_rating'] > 7.5)])
+#apply is a pandas method that runs a custom function on every single element in a series, here the series is x as genres column is now a list of words
+

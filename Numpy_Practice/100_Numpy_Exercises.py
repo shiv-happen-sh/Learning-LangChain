@@ -29,13 +29,20 @@ print(np.eye(3))
 #### 12. Create a 3x3x3 array with random values (★☆☆)
 print(np.random.random(9).reshape((3, 3)))
 #### 13. Create a 10x10 array with random values and find the minimum and maximum values (★☆☆)
-
+a = np.random.random(100).reshape((10, 10))
+print(a, np.max(a), np.min(a))
 #### 14. Create a random vector of size 30 and find the mean value (★☆☆)
-
+a = np.random.random(10)
+print(a, np.mean(a))
 #### 15. Create a 2d array with 1 on the border and 0 inside (★☆☆)
-
+a = np.ones((5, 5))
+a[1:4, 1:4] = 0
+print(a)
+#better way is to do a[1:-1, 1:-1] = 0, this accounts for every n x n matrix
 #### 16. How to add a border (filled with 0's) around an existing array? (★☆☆)
-
+#let a be the existing array for this case
+a[[0, -1], [0, -1]] = 0
+print(a)
 #### 17. What is the result of the following expression? (★☆☆)
 '''python
 0 * np.nan

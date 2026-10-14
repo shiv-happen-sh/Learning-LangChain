@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-df = pd.read_csv(r"C:\Users\ShivanshAgrawal\OneDrive\Desktop\Projects\ML\Housing.csv")
+df = pd.read_csv(r"Housing.csv")
 
 parameters = np.zeros((13, 1))
 

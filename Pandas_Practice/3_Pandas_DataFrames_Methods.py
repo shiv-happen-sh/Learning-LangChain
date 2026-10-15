@@ -158,3 +158,4 @@ def euclidean(row):
     return ((pt_a[0] - pt_b[1])**2 + (pt_a[1] - pt_b[0])**2)**0.5
 print(df.apply(euclidean, axis=1))#axis = 1 means we are applying the custom functions to rows and not columns
 
+ 

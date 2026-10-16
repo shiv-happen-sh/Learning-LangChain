@@ -1,7 +1,9 @@
 from langchain_openai import OpenAI
 from dotenv import load_dotenv
 
-llm = OpenAI(model = 'GPT-5.6 Sol')
+load_dotenv()
 
-result = llm.invoke("What is the capital of India")
+llm = OpenAI(model='GPT-5.6 Sol')
+
+result = llm.invoke("What is the capital of India?")
 print(result)

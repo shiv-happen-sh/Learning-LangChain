@@ -8,7 +8,7 @@ load_dotenv()
 
 model = ChatGoogleGenerativeAI(model='gemini-3.5-flash-lite')
 
-#Using the below code is wrng, because it prints the placeholders as literal text
+#Using the below code is wrong, because it prints the placeholders as literal text
 
 # chat_template = ChatPromptTemplate([
 #     SystemMessage("Your are a helpful {domain} expert"),

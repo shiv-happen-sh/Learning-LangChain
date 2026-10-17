@@ -1,4 +1,4 @@
-#STATIC AND DYNAMIC PROMPT 
+#STATIC AND DYNAMIC PROMPT (Single Turn Stand Alone Queries)
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import PromptTemplate, load_prompt
 from dotenv import load_dotenv

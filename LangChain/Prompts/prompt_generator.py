@@ -1,60 +1,4 @@
-#STATIC AND DYNAMIC PROMPT 
-from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import PromptTemplate
-from dotenv import load_dotenv
-import streamlit as st
-
-load_dotenv()
-
-model = ChatGoogleGenerativeAI(model = 'gemini-3.5-flash-lite')
-
-st.header('Research Tool!')
-
-#STATIC PROMPT:
-
-user_input = st.text_input('Enter your prompt')
-
-if st.button('Summarize (STATIC PROMPT)'):
-    result = model.invoke(user_input)
-    if isinstance(result.content, list):
-        st.write(result.content[0]['text'])
-    else:
-        st.write(result.content)
-
-#DYNAMIC PROMPT:
-
-paper_input = st.selectbox(
-    "Select Research Paper Name", 
-    [   
-        "Select...",
-        "Attention Is All You Need", 
-        "BERT: Pre-training Of Deep Bidirectional Transformers", 
-        "GPT-3: Language Models are Few-Shot Learners", 
-        "Diffusion Models Beat GANs on Image Synthesis"
-    ]
-)
-
-style_input = st.selectbox(
-    "Select Explanation Style", 
-    [    
-        "Select...",
-        "Beginner-Friendly",
-        "Technical",
-        "Code-Oriented",
-        "Mathematical"
-    ]
-)
-
-length_input = st.selectbox(
-    "Select Explanation Length", 
-    [
-        "Select...",
-        "Short (1 - 2 Paragraphs)",
-        "Medium (3 - 5 Paragraphs)",
-        "Long (detailed explanation)"
-    ]
-)
-
 # prompt_template = PromptTemplate(
 #     template = """
 #         Please summarize the research paper titled "{paper_input}" with the following specifications:
@@ -91,21 +35,4 @@ prompt_template = PromptTemplate.from_template(
     """
 )
 
-prompt = prompt_template.invoke(
-    {
-        'paper_input' : paper_input,
-        'style_input' : style_input,
-        'length_input' : length_input
-    }
-)
-
-if st.button("Summarize (DYNAMIC PROMPT)"):
-    result = model.invoke(prompt)
-    if isinstance(result.content, list):
-        st.write(result.content[0]['text'])
-    else:
-        st.write(result.content)
-
-
-
-
+prompt_template.save('template.json')

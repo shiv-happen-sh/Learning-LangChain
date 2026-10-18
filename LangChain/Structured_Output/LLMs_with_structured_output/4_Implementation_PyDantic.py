@@ -7,11 +7,6 @@ load_dotenv()
 
 model = ChatGoogleGenerativeAI(model='gemini-3.5-flash-lite')
 
-#schema for the data format
-
-#Annotated? -> sometimes just giving the key might not give the LLM a clear idea of what i want,for that i can use Annotated keyword along with the key datatype.
-
-#Optional? -> sometimes the key has to be made optional i.e. the LLM hs the choice to give its value depending on the text given
 class Review(BaseModel):
     key_themes: list[str] = Field(description="Write down all the key themes discussed in a list")
     summary: str = Field(description="Summarise in around one third of the given words")
@@ -30,6 +25,6 @@ print(result.summary)
 print(result.sentiment)
 print(result.pros)
 print(result.cons)
-print(result.reviewer_name) #Reviwer is not given in the text and thus the code will throw an error when i try to print the reviwer name
+print(result.reviewer_name) #Reveiwer is not given in the text and thus the code will throw an error when i try to print the reviewer name
 
 

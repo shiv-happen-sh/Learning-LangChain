@@ -22,7 +22,7 @@ prompt_3 = PromptTemplate(
 
 model_1 = ChatGoogleGenerativeAI(model='gemini-3.5-flash-lite')
 
-model_2 = ChatGroq(model='llama-3.1-8b-instant')
+model_2 = ChatGroq(model='openai/gpt-oss-120b')
 
 parser = StrOutputParser()
 

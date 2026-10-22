@@ -8,6 +8,8 @@ from typing import Literal
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 
+#THE CODE NEEDS A BIT OF DEBUGGING AS OF 10/23/2026
+
 load_dotenv()
 
 class Feedback(BaseModel):

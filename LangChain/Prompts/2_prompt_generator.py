@@ -19,7 +19,7 @@ from langchain_core.prompts import PromptTemplate
 #The above snippet was used earlier, it faces redundancy though, there should not be a need to mention input variables as a separate list
 #The below is the new code which is supported by langchain
 
-prompt_template = PromptTemplate.from_template(
+prompt_template = PromptTemplate.from_template( #Here using .from_template is not necessary, it's recommended though because in previous version of langchain, using just PromptTemplate, requires you to give input_variables at last as a list for all the placeholders in the template.
     template = """
         Please summarize the research paper titled "{paper_input}" with the following specifications:
         Explanation Style: {style_input}

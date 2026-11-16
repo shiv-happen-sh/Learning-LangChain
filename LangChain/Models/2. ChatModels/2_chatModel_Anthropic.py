@@ -7,4 +7,7 @@ model = ChatAnthropic(model='claude-3-5-sonnet-20241022')
 
 result = model.invoke("What is the capital of India")
 
-print(result.content)
+if(isinstance(result.content, list)):
+    print(result.content[0]['text'])
+else:
+    print(result.content)

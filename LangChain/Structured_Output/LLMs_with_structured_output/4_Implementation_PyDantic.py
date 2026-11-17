@@ -25,6 +25,6 @@ print(result.summary)
 print(result.sentiment)
 print(result.pros)
 print(result.cons)
-print(result.reviewer_name) #Reveiwer is not given in the text and thus the code will throw an error when i try to print the reviewer name
+print(result.reviewer_name) #Reveiwer is not given in the text and thus the code will print none or anonymous, etc.
 
 

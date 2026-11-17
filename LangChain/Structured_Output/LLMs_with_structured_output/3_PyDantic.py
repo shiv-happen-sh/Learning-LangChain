@@ -27,10 +27,12 @@ new_student = {'name': 'shivansh', 'age': '32', 'email': 'abc@gmail.com', 'cgpa'
 
 student = Student(**new_student)
 print(student)
-#This will not throw an error inspite of having str in place of int because python implicitly has the capability to convert it from str to int datatype
+#This will not throw an error inspite of having str in place of int because pydantic implicitly has the capability to convert it from str to int datatype
 
 #To convert the student pydantic obj to a dict we can do the following:
 student_dict = dict(student)
+print(student_dict)
 
 #To convert the student pydantic obj to json we can do the following:
 student_json = student.model_dump_json()
+print(student_json)

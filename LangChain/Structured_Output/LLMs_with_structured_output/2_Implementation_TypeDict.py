@@ -1,6 +1,6 @@
 from langchain_google_genai import ChatGoogleGenerativeAI
 from dotenv import load_dotenv
-from typing import TypedDict, Annotated, Optional, Literal
+from typing import TypedDict, Annotated, Optional, Literal, NotRequired
 
 load_dotenv()
 
@@ -10,11 +10,13 @@ model = ChatGoogleGenerativeAI(model='gemini-3.5-flash-lite')
 
 #Annotated? -> sometimes just giving the key might not give the LLM a clear idea of what i want,for that i can use Annotated keyword along with the key datatype.
 
-#Optional? -> sometimes the key has to be made optional i.e. the LLM hs the choice to give its value depending on the text given
+#Optional? -> sometimes the key has to be made optional i.e. the LLM hs the choice to give its value depending on the text given, it can also return None
+
+#NotRequired? -> sometimes the key itself has to be redacted and we use NotRequired to completely remove the key
 class Review(TypedDict):
     key_themes: Annotated[list[str], "Write down all the key themes discussed in a list"]
     summary: Annotated[str, "Summarise in around one third of the given words"]
-    sentiment: Annotated[Literal["pos", "neg"], 'Return sentiment of the review, either negative, positive or neutral']
+    sentiment: Annotated[Literal["pos", "neg", "neutral"], 'Return sentiment of the review, either negative, positive or neutral']
     pros: Annotated[Optional[list[str]], "Write down all the pros inside a list"]
     cons: Annotated[Optional[list[str]], "Write down all the cons inside a list"]
     reviewer_name: Annotated[Optional[str], "Write the name of the reviewer"]
@@ -29,4 +31,4 @@ print(result['summary'])
 print(result['sentiment'])
 print(result['pros'])
 print(result['cons'])
-print(result['reviewer_name']) #Reveiwer is not given in the text and thus the code will throw an error when i try to print the reveiwer name
+print(result['reviewer_name']) #Reveiwer is not given in the text and thus it will either print nothing or something like 'not give', 'anonymous', etc.

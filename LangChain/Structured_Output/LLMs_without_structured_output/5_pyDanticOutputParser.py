@@ -30,6 +30,7 @@ prompt = template.invoke({
 })
 
 result = model.invoke(prompt)
+print(result)
 
 if isinstance(result.content, list):
     person = parser.parse(result.content[0]['text'])

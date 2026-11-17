@@ -17,7 +17,7 @@ prompt_2 = PromptTemplate(
 )
 
 prompt_3 = PromptTemplate(
-    template='Merger the provided notes and quiz into a single document \nnotes -> {notes} and quiz -> {quiz}'
+    template='Merge the provided notes and quiz into a single document \nnotes -> {notes} and quiz -> {quiz}'
 )
 
 model_1 = ChatGoogleGenerativeAI(model='gemini-3.5-flash-lite')

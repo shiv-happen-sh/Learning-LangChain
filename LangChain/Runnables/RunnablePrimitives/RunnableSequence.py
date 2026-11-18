@@ -25,3 +25,7 @@ chain = RunnableSequence(prompt1, model, parser, prompt2, model, parser)
 result = chain.invoke({'topic':'AI'})
 
 print(result)
+
+#Going forward RunnableSequence will be used in every other RunnablePrimitives as well, like it's the most basic primitive that is used everywhere.
+#This gave birth to LCEL (LangChain Expression Language) which helps define RunnableSequence using Pipe Operators '|'.
+#Eg. chain1 | chain2 | chain3... and so on instead of RunnableSequence(chain1, chain2, chain3...)

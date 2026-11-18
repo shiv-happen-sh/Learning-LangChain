@@ -6,6 +6,6 @@ loader = DirectoryLoader(
     loader_cls=PyPDFLoader #Mentions the loader that we are going to use to load the files
 )
 
-docs = loader.load()
+docs = loader.load() #Use loader.lazy_load() if needed
 
 print(len(docs)) #Should return the combined number of pages of both the PDFs (or Books in this case)

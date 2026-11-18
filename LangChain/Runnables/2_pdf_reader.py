@@ -33,4 +33,4 @@ answer = llm.invoke(prompt)
 
 print(answer)
 
-
+#Here as well we have to use different functions at each step which can be automated using a chain.

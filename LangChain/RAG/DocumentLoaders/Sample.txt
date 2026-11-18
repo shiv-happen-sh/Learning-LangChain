@@ -1,0 +1,121 @@
+Document A — Field Notes from the Glass Archive
+Author: Mira Solène | Revision: 07 | Date: 2031-04-19
+Tags: archive, weather, “uncertain”, #sample-data
+
+At 06:14, the archive doors opened with a sound like a spoon circling the rim of a cup. I entered carrying one notebook, two pens, and a paper bag marked “FRAGILE — contains absolutely nothing fragile.” The guard, whose badge read J. O’Connell, looked at the bag and said, “That’s what they all claim.”
+
+The archive contains 8,412 boxes, although the catalog lists 8,411. Nobody agrees where the extra box came from. It sits on Shelf Ω-3, between a ledger of lighthouse repairs and a folder labeled “PLEASE DO NOT FILE.” Its surface is warm, even in winter; if tapped twice, it answers with a faint click. The sound resembles a tiny lock turning.
+
+I was assigned to inspect Room 12B. The room has three windows, four chairs, and a clock that runs backward whenever it rains. Today’s weather report said: drizzle, 11°C, wind from the west. The clock moved from 10:02 to 10:01, then stopped.
+
+Inside the first drawer I found a list of names:
+
+— Anaïs Bell
+— S. R. Patel
+— “North Window”
+— Émile J. Kovář
+— Someone whose name had been scratched out
+— 𐐷 (possibly a symbol, possibly a typo)
+
+Each name had a number beside it. Most were ordinary: 14, 28, 36. One was written as 3.14159… and another as “a little more than seven.” The entry for North Window had no number, only a blue thread tied in a knot.
+
+I checked the inventory database. It returned this message:
+
+ERROR 0x00F7: record found, location unknown.
+Try again? [Y/n]
+
+I pressed Y. The screen went dark, then displayed a sentence: “Please return the afternoon before you leave.” I took a screenshot, but the image file was empty. Its metadata, however, included the coordinates 48°51′24″N, 2°21′08″E. Those coordinates point to a place I’ve never visited—or at least don’t remember visiting.
+
+At 09:37, a rainstorm began. It was not a normal storm. Rain fell upward from the pavement to the clouds, carrying leaves, receipts, and one red umbrella. People outside continued walking as though nothing unusual had happened. A cyclist passed the window and waved. His bicycle had no wheels.
+
+The clock resumed. It showed 08:55.
+
+In Box 92, I found a postcard addressed to me in handwriting I recognized. The message read:
+
+Dear Mira,
+You left the key where the river divides.
+Don’t follow the lights.
+— M.
+
+No stamp. No postmark. The river near my apartment divides only in old maps, where a footbridge crosses a channel that was filled in decades ago.
+
+I called the front desk. No one answered. I called my brother; he picked up on the sixth ring.
+
+“Are you still at work?” he asked.
+
+“Yes,” I said. “How did you know?”
+
+There was a pause. Then he replied, “You called yesterday about the same box.”
+
+I had not called him yesterday. My phone log showed one outgoing call at 08:55, lasting exactly 00:00. The timestamp was tomorrow’s date.
+
+By noon, I had written the following observations on the back of a catalog card:
+
+1. The extra box is not listed.
+2. The clock may be connected to precipitation.
+3. A name can be a direction.
+4. A missing place can still have coordinates.
+5. Never trust a message that begins with “Dear Mira.”
+6. Don’t leave the key near water.
+
+A quiet bell rang from the stairwell. I followed the sound to the basement. At the bottom step sat a glass jar with a label:
+
+“Archive Sample — Do Not Open
+Contents: 1 (one) yesterday, sealed under pressure.”
+
+Inside the jar, something moved like a folded sheet of paper. The jar was cold. On its lid, someone had etched the characters ∴ ∞ ∑ and, beneath them, a small arrow pointing up.
+
+I went back upstairs. The extra box was gone.
+
+On the shelf where it had stood, there was now a damp circle and a single blue thread. I put the thread in my pocket, although the catalog says loose materials must remain in the reading room. That rule is printed in red beneath the heading “COMMON SENSE,” which seems unnecessarily judgmental.
+
+At 14:03, the guard asked whether I had found anything unusual.
+
+“Nothing fragile,” I said.
+
+He smiled as if he understood the joke. Then he opened the door for me. Outside, the street was dry, the sky was clear, and a red umbrella drifted past at shoulder height. It stopped in front of the entrance.
+
+Someone had written a word across its fabric in silver ink:
+
+RETURN.
+
+I walked home by the long route, avoiding the river and every window that faced north. At the corner, a shopkeeper handed me a receipt for an item I had not purchased:
+
+Item: one afternoon
+Quantity: 1
+Subtotal: $0.00
+Tax: unknowable
+Total: due upon arrival
+
+The paper smelled faintly of rain. I folded it into my notebook and kept walking.
+
+Tonight I’ll check the old maps. If the bridge still exists somewhere, perhaps the key is there. If the key is there, I won’t pick it up. Probably.
+
+[End of Document A]
+
+--- DOCUMENT B: SMALL, UNRELATED DATA FRAGMENTS ---
+
+A. Café order
+2× espresso; 1 crème brûlée; ½ glass of water.
+Note: “No sugar, please!” → Confirmed ☑
+
+B. Test string
+ASCII: !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+Unicode: café naïve jalapeño façade coöperate
+Math: ∑(xᵢ²) ≈ πr²; Δt → 0; √(-1) = i
+Currency: $19.99 | €7,50 | £4.20 | ¥1200
+Emoji: ☀️ 🌧️ 🧭 📚 🪶
+
+C. Mixed punctuation
+“Wait—what?” she asked. ‘I’m not sure…’ He replied: “Neither am I!”
+Path: C:\Users\sample\notes\file.txt
+URL: https://example.invalid/a?b=2&c=hello%20world#top
+JSON-ish: {"ok": true, "count": 3, "label": "α-β"}
+Markup: <section data-mode="test">A &amp; B</section>
+
+D. Whitespace sample
+Tabs	are	here.
+Multiple   spaces     are      intentional.
+
+Blank lines separate the sections.
+The final line has a trailing idea →

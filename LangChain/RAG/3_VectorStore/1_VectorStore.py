@@ -34,7 +34,7 @@ embedding = GoogleGenerativeAIEmbeddings(model='gemini-embedding-2')
 vector_store = Chroma(
     embedding_function=embedding,
     persist_directory='Chroma_DB_For_Vector_Store', #Directory to store the embeddings into
-    collection_name='sample'
+    collection_name='sample_1'
 )
 
 docs = [doc1, doc2, doc3, doc4, doc5]

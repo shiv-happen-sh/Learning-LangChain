@@ -1,5 +1,5 @@
 #Give the retriever a query, it hits the Wiki API and retrieves the most relevant content and returns Document objects.
-from langchain_community.retrievers import WikipediaRetriever
+from langchain_classic.retrievers import WikipediaRetriever
 
 retriever = WikipediaRetriever(top_k_results=2, lang="en")#Top 2 results in english language
 

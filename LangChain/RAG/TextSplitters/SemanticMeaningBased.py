@@ -4,11 +4,16 @@
 
 from langchain_experimental.text_splitter import SemanticChunker 
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
+from dotenv import load_dotenv
+
+load_dotenv()
+
+embedding = GoogleGenerativeAIEmbeddings(model='gemini-embedding-2')
 
 splitter = SemanticChunker(
-    GoogleGenerativeAIEmbeddings(model='gemini-embedding-2', output_dimensionality=32), 
+    embedding,
     #Take SD of all the cosine similarities of the embeddings produced and separate a chunk whenever the embedding is 1 satndard deviation away from the similarity.
-    breakpoint_threshold_type = "standard deviation", 
+    breakpoint_threshold_type = 'standard_deviation', 
     breakpoint_threshold_amount= 1
 )
 
@@ -20,4 +25,4 @@ The Indian Premier League (IPL) is the biggest cricket league in the world. Peop
 #The text above is divided into sentences, then the sentences with a high similarity are merged into one chunk and rest are kept as is
 
 chunks = splitter.split_text(text)
-print(chunks[0], chunks[1])
+print(chunks[0], '\n', chunks[1])

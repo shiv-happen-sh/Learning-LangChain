@@ -1,2 +1,3 @@
 .env
 venv_langchain/
+LangChain/Chroma_DB_For_Vector_Store/

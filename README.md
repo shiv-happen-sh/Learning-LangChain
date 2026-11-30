@@ -36,7 +36,7 @@ Run commands from the repository root. For example:
     python "LangChain/Chains/simple_chain.py"
     python "LangChain/RAG/1_DocumentLoaders/1_TextLoader.py"
 
-Some scripts require API credentials, local sample files, or external services. Read the top of each script before running it.
+Some scripts require API credentials, local sample files, or external services. 
 
 ## Data and generated files
 

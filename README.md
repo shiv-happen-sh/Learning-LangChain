@@ -1,4 +1,4 @@
-# Machine Learning Practice
+# Learning LangChain
 
 A personal learning repository for Python data work, classical machine learning, and LangChain experiments. The code is organized as small scripts and examples rather than a single installable application.
 
